@@ -8,7 +8,7 @@ NCMB には「認証」の機能がある。「認証」とは、「ユーザー
    - アプリケーションがなければ新しく作る
 3. [NCMB の SDK ダウンロードページ](https://mbaas.nifcloud.com/doc/current/introduction/sdkdownload_unity.html) から「github 上のリリースページ」を開き、最新版の SDK をダウンロードしてプロジェクトにインポートする
    - SDK は zip でダウンロードされてくるので、展開して .unitypackage ファイルをインポートすること
-4. userauth.unitypackage をダウンロードしてプロジェクトにインポートする
+4. [userauth.unitypackage](https://github.com/dsuz/network-game-dev-2021/raw/master/UnityPackages/userauth.unitypackage) をダウンロードしてプロジェクトにインポートする
 5. /Assets/2 UserAuth/UserManager シーンを開き、以下の設定をする
    - NCMBSettings オブジェクトに追加されている NCMBSettings コンポーネントの Application Key, Client Key に、NCMB のアプリ設定からアプリケーションキーとクライアントキーをコピペする
    - NCMB ではこのコンポーネントを「NCMBSettings」という名前のオブジェクトに追加しなければならない
@@ -27,7 +27,7 @@ NCMB には「認証」の機能がある。「認証」とは、「ユーザー
 
 # 仕組み・用語について
 
-1. ユーザー管理の仕組みはすべて UserManager.cs に実装されており、各ボタンを押すとそれぞれに対応したメソッドを呼び出している
+1. ユーザー管理の仕組みはすべて [UserManager.cs](https://github.com/dsuz/network-game-dev-2021/blob/master/Assets/2%20UserAuth/UserManager.cs) に実装されており、各ボタンを押すとそれぞれに対応したメソッドを呼び出している
 2. この機能は [会員管理 - 基本的な使い方](https://mbaas.nifcloud.com/doc/current/user/basic_usage_unity.html) の内容を実装している
 3. 各クラス・メソッド等の細かい仕様は [SDK リファレンス](https://mbaas.nifcloud.com/assets/sdk_doc/unity/Help/index.html) に載っている
 
