@@ -1,6 +1,4 @@
-# Nifty Cloud Mobile Backend (NCMB) を使ってランキング機能を実装する
-
-NCMB には[このような機能](https://mbaas.nifcloud.com/function.htm)がある。
+Nifty Cloud Mobile Backend (NCMB) には[このような機能](https://mbaas.nifcloud.com/function.htm)がある。
 
 まず、「データストア」機能を使って「ハイスコア ランキング機能」を作ってみる。ランキング機能とはどういう性質があるかというと、「ユーザーに依存しない情報」である。つまり、全てのユーザーに同じ情報を提供しているということである。
 
