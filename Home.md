@@ -10,6 +10,6 @@
   - [[NCMB を使ってランキング機能を実装する]]
   - [[NCMB を使ってログイン機能を実装する]]
   - ~[ターン制ネットワークゲーム例](https://github.com/dsuz/balloon-challenge)~
-  - [ターン制ネットワークゲームの作り方](https://github.com/dsuz/network-game-dev-1st-term-2020/wiki/turnbased1)
+  - [[ターン制ネットワークゲームの作り方]]
 
  
